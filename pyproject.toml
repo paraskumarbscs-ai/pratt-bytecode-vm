@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pratt-bytecode-vm"
+version = "0.1.0"
+description = "Zero-dependency Pratt parser, AST optimizer, binary bytecode compiler, and stack-based virtual machine in pure Python."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Paras Kumar", email = "paras.kumar.bscs@gmail.com" }]
+
+[project.scripts]
+prattvm = "prattvm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["prattvm*"]
