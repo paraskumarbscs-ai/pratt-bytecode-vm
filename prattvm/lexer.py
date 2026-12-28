@@ -79,7 +79,7 @@ class Lexer:
             ch = self._peek()
             if ch in (" ", "\t", "\r", "\n"):
                 self._advance()
-            elif ch == "/" and self._peek(1) == "/":
+            elif ch == "#":
                 while not self._at_end() and self._peek() != "\n":
                     self._advance()
             elif ch == "/" and self._peek(1) == "*":
